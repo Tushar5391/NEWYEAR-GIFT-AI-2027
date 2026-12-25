@@ -8,7 +8,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000/api/recommend";
+const API_URL = "https://newyear-gift-ai-2027.onrender.com/api/recommend";
 
 const getGiftImage = (giftName) => {
   const filename = giftName
