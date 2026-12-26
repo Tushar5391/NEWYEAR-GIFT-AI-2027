@@ -13,12 +13,16 @@ app = FastAPI(
 # CORS Configuration
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://newyear-gift-ai-2027.vercel.app",
+        "https://newyear-gift-ai-2027-git-main-tushar5391.vercel.app",
+        "https://newyear-gift-ai-2027-l2srs9xew-tushar5391.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 class GiftRequest(BaseModel):
     relationship: str
